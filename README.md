@@ -1,3 +1,13 @@
+# ZankaFX
+
+**ZankaFX** is part of **ZankaStudios** (After Effects-style). It is a fork of [EffectCraft](https://github.com/storytold/effectcraft) by the ArtCraft Team (MIT OR Apache-2.0) with its own name, icon and branding; ZankaStudios is not affiliated with ArtCraft. See [NOTICE](NOTICE).
+
+Build: `cargo build --release -p effectcraft` (the program is `zankafx.exe`). Upstream updates: `git fetch upstream && git merge upstream/main`.
+
+The upstream README follows.
+
+---
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>

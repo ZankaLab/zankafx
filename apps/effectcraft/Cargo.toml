@@ -4,7 +4,12 @@ description = "EffectCraft desktop app"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-default-run = "effectcraft"
+default-run = "zankafx"
+
+# The crate keeps its upstream name for simple merges; the program is zankafx.exe.
+[[bin]]
+name = "zankafx"
+path = "src/main.rs"
 
 [lints]
 workspace = true

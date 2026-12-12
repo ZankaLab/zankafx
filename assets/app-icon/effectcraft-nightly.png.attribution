@@ -1,9 +1,7 @@
 asset:        effectcraft-nightly.png
-title:        EffectCraft nightly app icon, 256 px
-author:       EffectCraft contributors (drawing by the project owner in ArtCraft)
-source:       original work
+title:        ZankaFX app icon (ZankaStudios family tile: the app's symbol and its code "Fx" on its gradient)
+author:       ZankaStudios
+source:       original work drawn by tools/glyphs.py and zanka_tile.py, rendered by tools/svg2png (resvg); replaces the EffectCraft icon under the same file name
 license:      MIT OR Apache-2.0
-license-file: assets/app-icon/LICENSE.txt
-added:        2026-11-24 by EffectCraft contributors (Claude agent, nightly icon derivatives)
-notes:        Derived from assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png by moving only the background colour to #5e2443 (assets/app-icon/nightly-provenance.json).
-
+license-file: LICENSE-APACHE
+added:        2026-12-11 by Claude (agent) for ZankaStudios
